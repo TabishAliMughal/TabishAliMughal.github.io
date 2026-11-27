@@ -41,5 +41,13 @@ window.ENTITY_APPS = {
     "entity-bubbleshooter": {
         playUrl: "",
         testingUrl: "https://play.google.com/apps/testing/com.entity.bubbleshooter.game"
+    },
+    "entity-dropsort": {
+        playUrl: "",
+        testingUrl: "https://play.google.com/apps/testing/com.entity.dropsort.game"
+    },
+    "entity-loopfill": {
+        playUrl: "",
+        testingUrl: "https://play.google.com/apps/testing/com.entity.loopfill.game"
     }
 };

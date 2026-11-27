@@ -42,6 +42,8 @@ LOGOS = {
     "entity-wordpuzzleselecting": {"folder": "Entity-WordPuzzleSelecting_game", "file": "icon.png", "box": FULL},
     "entity-bricksbreaker":       {"folder": "Entity-BricksBreaker_game",       "file": "icon.png", "box": FULL},
     "entity-bubbleshooter":       {"folder": "Entity-BubbleShooter_game",       "file": "icon.png", "box": FULL},
+    "entity-dropsort":            {"folder": "Entity-DropSort_game",            "file": "icon.png", "box": FULL},
+    "entity-loopfill":            {"folder": "Entity-LoopFill_game",            "file": "icon.png", "box": FULL},
 }
 
 REPO = Path(__file__).resolve().parent.parent

@@ -68,7 +68,7 @@ All Entity / Entity Corporation wording (tagline, ~160-character meta/OG descrip
 (`.site-bar`, `.crumbs`, `.card`, `footer`, tokens.css + entity.css) plus `assets/css/company.css`, which widens the page
 to 1080 px (`body.company`) and adds the following blocks:
 - `.company-hero`: 160 px logo (96 px under 640 px) + amber `.eyebrow` + gradient `h1` + tagline + three buttons (games, all Entity apps, Play developer page).
-- `#ecosystem`: see "Entity ecosystem section" below. Its Games block `#games` holds the `.games-grid`: 7 `.game-card` items (auto-fill, min 220 px; 2 columns under 520 px, 1 under 360 px). Each has
+- `#ecosystem`: see "Entity ecosystem section" below. Its Games block `#games` holds the `.games-grid`: 9 `.game-card` items (auto-fill, min 220 px; 2 columns under 520 px, 1 under 360 px). Each has
   `data-app="<slug>"`, so `apps.js` applies `playUrl` (the "Coming soon" badge goes live) and `testingUrl` (the beta button) from
   `apps-data.js`. The testing URLs are also hard-coded as the no-JS fallback. The icon link goes to the game page.
 - `#approach`: `.section-lead` + `.approach` icon list: privacy first and offline-first (all apps), then kid-safe games, child-safe ads in games, step-by-step difficulty (game-only items say so).
@@ -102,7 +102,7 @@ Music (`#music`), Notification (`#notification`), Extensions (`#extensions`), AI
 - Each block: `h3.branch-brand` holding the branch `logo.svg` (alt = branch name, height `clamp(34px, 8.5vw, 52px)`),
   a one-line `.branch-lead`, then cards. Each block sets `style="--accent:<Accent A>"` (Branding/README.md palette),
   used as the 3 px top border of its `.eco-card`s.
-- Games keeps the 7 `.game-card`s (headings are now `h4`) plus a "More games in the works" `.eco-grid` (Drop Sort, Loop Sort).
+- Games holds the 9 `.game-card`s (headings are `h4`); Drop Sort and Loop Fill joined them when they entered closed testing (2026-11-27).
 - `.eco-grid` / `.eco-card`: auto-fill min 240 px, 1 column under 520 px. Card = `h4` name, user-facing one-liner, badge.
 - `.eco-badge` states (all >= 4.5:1 on `--surface`): `a.is-live` (`--ok` fill, navy text, links to the live app),
   `.is-soon` (amber text, amber tint, "Coming soon"), `.is-internal` (muted, dashed, "Internal tool").
