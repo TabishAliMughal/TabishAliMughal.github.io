@@ -30,5 +30,9 @@
   "com.entity.loopfill.game": {
     "latestVersionCode": 1,
     "minSupportedVersionCode": 1
+  },
+  "com.entity.dropsort.game": {
+    "latestVersionCode": 1,
+    "minSupportedVersionCode": 1
   }
 }
