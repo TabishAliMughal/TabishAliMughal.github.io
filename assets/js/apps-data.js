@@ -49,5 +49,10 @@ window.ENTITY_APPS = {
     "entity-loopfill": {
         playUrl: "",
         testingUrl: "https://play.google.com/apps/testing/com.entity.loopfill.game"
+    },
+    // Internal testing only: no testingUrl. Set playUrl to https://play.google.com/store/apps/details?id=com.entity.music.app when public.
+    "entity-music": {
+        playUrl: "",
+        testingUrl: ""
     }
 };
