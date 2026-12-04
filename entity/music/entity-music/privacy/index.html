@@ -23,7 +23,7 @@
 <nav class="crumbs"><a href="/">Home</a> / <a href="/entity/#music">Music</a> / Entity Music</nav>
 <div class="card policy">
 <h1>Entity Music &mdash; Privacy Policy</h1>
-<p class="muted">Effective and last updated: <time datetime="2026-12-03">3 December 2026</time><br>
+<p class="muted">Effective and last updated: <time datetime="2026-12-04">4 December 2026</time><br>
 App: Entity Music (Android package <code>com.entity.music.app</code>)<br>
 Developer: Tabish Ali Mughal</p>
 
@@ -35,7 +35,7 @@ which have their own policies, or other companies' websites and services.</p>
 <li>There are no accounts. Your music library and everything you do with it are stored on your device. We do not receive them.</li>
 <li>The app shows ads from <strong>Google AdMob</strong>. Google collects device and ad data for this, including the advertising ID, unless you limit it (section 6).</li>
 <li>Online features, when they are switched on in a release, contact our server and, for album art, MusicBrainz and the Cover Art Archive (section 7).</li>
-<li>Android may back up the app's data to your own Google account (section 3).</li>
+<li>Android backup is turned off for the app (section 3).</li>
 </ul>
 
 <h2>1. No accounts, and nothing sent to us about your library</h2>
@@ -50,7 +50,7 @@ contacts, camera, microphone, photos, videos, messages or precise location.</p>
 <li><strong>Your changes:</strong> tag edits (kept in the app, not written to your files), and equalizer, tone and other sound presets and assignments.</li>
 <li><strong>Settings:</strong> appearance, playback, volume panel and library settings, your choice on the Accessibility disclosure, and the timer that spaces out ads.</li>
 <li><strong>Audio devices:</strong> names of Bluetooth, USB or other audio devices with the volume or sound profile used for them; and, for Bluetooth devices you mark for autoplay, the name, Bluetooth hardware address, delay and volume.</li>
-<li><strong>Optional profile:</strong> a name and age, only if you enter them. They are not used for ads and not sent to us.</li>
+<li><strong>Optional profile:</strong> a name and age (13 or over), only if you enter them. They are not used for ads and not sent to us.</li>
 <li><strong>Online features, if on:</strong> a copy of catalog information, cached audio and the songs you download.</li>
 </ul>
 <p>Data leaves the app when you choose to share it. For example, exporting a playlist makes a file with song titles,
@@ -58,29 +58,28 @@ artists and file locations and gives it to the app you pick.</p>
 
 <h2>3. How to delete your data, and Android backup</h2>
 <ul>
-<li><strong>In the app:</strong> you can delete playlists, remove likes, revert tag edits, delete presets, unmark Bluetooth devices, and clear your profile (Settings &gt; Profile). Settings &gt; Data &gt; Clear library cache removes the scanned list and chosen folders. It <em>keeps</em> likes, playlists, ratings, play history, the tracks they refer to, and settings. The list can be rebuilt by a later scan.</li>
-<li><strong>Everything:</strong> Android Settings &gt; Apps &gt; Entity Music &gt; Storage &gt; Clear storage, or uninstall the app. This deletes the app's data from the device. Your own music files, and files you exported or shared, are not deleted.</li>
+<li><strong>In the app:</strong> you can delete playlists, remove likes, revert tag edits, delete presets, unmark Bluetooth devices, clear your profile (Settings &gt; Profile), and clear your play history and play counts (Settings &gt; Data &gt; Clear history; likes, playlists and ratings stay). Settings &gt; Data &gt; Clear library cache removes the scanned list and chosen folders. It <em>keeps</em> likes, playlists, ratings, play history, the tracks they refer to, and settings. The list can be rebuilt by a later scan.</li>
+<li><strong>All app data:</strong> Settings &gt; Data &gt; Delete all my data removes everything the app stores on the device: the library database, playlists, likes, history, tag edits, presets, settings, profile, saved audio devices, downloads, cached audio, downloaded album art, exported playlist files and copies of files you picked. It also resets your ad consent choice. It does not delete your music files, files you shared to other apps, or data Google already holds for ads.</li>
+<li><strong>Through Android:</strong> Android Settings &gt; Apps &gt; Entity Music &gt; Storage &gt; Clear storage, or uninstall the app. This deletes the app's data from the device. Your own music files, and files you exported or shared, are not deleted.</li>
 </ul>
-<p><strong>Backup is enabled for the app.</strong> If backup is on for your phone, Android may copy the app's stored data,
-including the items in section 2, to your Google account, or transfer it when you set up a new phone. Google runs that
-backup; we cannot see it. A backup can remain after you uninstall and can be restored when you reinstall. You can turn
-off backup or delete backups in Android's backup settings and Google Drive.</p>
+<p><strong>Backup is turned off for the app.</strong> The app tells Android not to back up its data to your Google account. Some phones may still copy app data directly when you move to a new phone, or through the maker's own transfer tool.</p>
 
 <h2>4. Permissions and why they are used</h2>
 <ul>
 <li><strong>Music and audio</strong> (<code>READ_MEDIA_AUDIO</code>; <code>READ_EXTERNAL_STORAGE</code> on Android 12 and older): find and play audio on your device. If you pick a folder, Android also gives the app access to that folder. If you import a playlist, the app reads the file you pick.</li>
 <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): player controls and the &ldquo;tap to play&rdquo; Bluetooth notification.</li>
 <li><strong>Foreground service, media playback</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_<wbr>MEDIA_PLAYBACK</code>) and <strong>wake lock</strong> (<code>WAKE_LOCK</code>): keep music playing in the background.</li>
-<li><strong>Display over other apps</strong> (<code>SYSTEM_ALERT_WINDOW</code>): optional. Shows the volume panel and floating player over other apps, and lets Bluetooth autoplay open the app. It does not read what other apps show.</li>
+<li><strong>Display over other apps</strong> (<code>SYSTEM_ALERT_WINDOW</code>): optional, asked after its own disclosure, where you can decline. Shows the volume panel and floating player over other apps, and lets Bluetooth autoplay open the app. It does not read what other apps show.</li>
 <li><strong>Nearby devices</strong> (<code>BLUETOOTH_CONNECT</code>): optional. Lists your paired devices' names and addresses and recognises a device you marked when it connects. Only marked devices are saved for autoplay. The app does not scan for new Bluetooth devices.</li>
 <li><strong>Audio settings</strong> (<code>MODIFY_AUDIO_SETTINGS</code>): volume, output and sound processing. It does not record sound.</li>
 <li><strong>Vibration</strong> (<code>VIBRATE</code>): touch feedback.</li>
-<li><strong>Internet, network and Wi-Fi state</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>): ads, online features, and checking for a connection or Wi-Fi.</li>
+<li><strong>Internet, network and Wi-Fi state</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>): ads, online features, and checking for a connection or Wi-Fi. <code>CHANGE_WIFI_MULTICAST_STATE</code> and <code>ACCESS_LOCAL_NETWORK</code> are added by the app's React Native and Expo libraries; Entity Music does not use them to look for devices on your network.</li>
 <li><strong>Advertising ID and ad services</strong> (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code>): added by Google's ads software to deliver, personalise and measure ads.</li>
-<li><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): added by a background-work library that Google's ads software includes, to restore scheduled work. The app does not use it to start music.</li>
+<li><strong>Internal permission</strong> (<code>com.entity.music.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>): added by Android's support libraries so only this app can send messages to its own internal receivers. It gives no access to your data.</li>
 <li><strong>Accessibility service:</strong> see section 5.</li>
 </ul>
 <p>You can refuse or turn off optional permissions in Android settings; only the related feature stops working.</p>
+<p><strong>Media controls outside the app:</strong> the notification, lock screen, home-screen widgets and the media session show the playing track's title, artist and cover. Android Auto, Google Assistant, Wear OS, the system UI and Bluetooth devices can show these details and browse your local library. Other apps can't connect to it, except system components Android trusts. This stays on your device and the connected car or accessory; it is not sent to us.</p>
 
 <h2>5. Accessibility service</h2>
 <p>Entity Music includes an Android Accessibility service for its optional custom volume panel. It is <strong>off by
@@ -89,7 +88,7 @@ default</strong>.</p>
 <li><strong>What it does:</strong> it detects presses of the hardware volume-up and volume-down keys, changes the volume, shows the Entity Music volume panel instead of Android's, and, if enabled, skips tracks when you hold a key.</li>
 <li><strong>What it does not do:</strong> it does not read your screen, window content, text, passwords or what you do in other apps. It requests no accessibility events and has no permission to retrieve window content. Android's key filter may pass it other hardware key presses; it ignores them, lets them through unchanged, and does not record them.</li>
 <li><strong>Data:</strong> key presses are not stored, collected or shared. The resulting volume level is saved on your device. The service is not used for ads.</li>
-<li><strong>Consent:</strong> the app shows a disclosure first. The service acts on keys only after you agree, allow display over other apps, and turn it on in Android's Accessibility settings.</li>
+<li><strong>Consent:</strong> the app shows a disclosure first, where you can agree or decline. If you decline, the normal Android volume panel is used. The service acts on keys only after you agree, allow display over other apps, and turn it on in Android's Accessibility settings.</li>
 <li><strong>Turning it off:</strong> Entity Music Settings &gt; Volume panel &gt; Withdraw consent stops it acting on keys. To turn the service itself off, go to Android Settings &gt; Accessibility &gt; Entity Music volume panel (menu names vary by phone). Everything else in the app works without it.</li>
 </ul>
 
@@ -106,7 +105,7 @@ keeping the ads service working. Google and its advertising partners may use thi
 <p><strong>Your choices:</strong></p>
 <ul>
 <li>Where a consent message is required, such as in the EEA, UK and Switzerland, it lets you choose when it is shown. Refusing may mean non-personalised or limited ads, or none. Elsewhere ads may be personalised without a message, where the law allows.</li>
-<li>If your version of the app has an ad privacy options item in Settings, use it to change your choice. Otherwise, clearing the app's storage (section 3) resets it and the message is shown again where required; this also erases your other app data.</li>
+<li>Where Google's consent system requires it for your region, Settings &gt; About shows an ad privacy options item. Use it to change your choice at any time. Delete all my data (section 3) also resets the choice.</li>
 <li>In Android Settings, find Ads or Privacy &gt; Ads to delete or reset the advertising ID and manage ad topics.</li>
 <li>Manage personalised ads for your Google account at <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>.</li>
 </ul>
@@ -129,14 +128,13 @@ ads still use the network. If your version shows an Online library, those featur
 Links that open a website, the Play Store or your email app are handled by those services.</p>
 
 <h2>8. Sharing and selling</h2>
-<p>We do not sell your data for money, and we do not receive your library or activity. Data goes to: Google, for ads (section 6)
-and for Android backup if you use it (section 3); hosting providers and album-art services, for online features (section 7);
+<p>We do not sell your data for money, and we do not receive your library or activity. Data goes to: Google, for ads (section 6); hosting providers and album-art services, for online features (section 7);
 apps you share a file with; and authorities, where the law requires us to disclose something we hold.
 Some US state laws may treat personalised advertising as &ldquo;selling&rdquo;, &ldquo;sharing&rdquo; or
 &ldquo;targeted advertising&rdquo;; use the choices in section 6 to limit it.</p>
 
 <h2>9. Retention</h2>
-<p>Data on your device stays until you delete it (section 3). Cached audio may be removed automatically. Google keeps ad and backup data under its own policies. Online
+<p>Data on your device stays until you delete it (section 3). Cached audio may be removed automatically. Google keeps ad data under its own policies. Online
 server logs, if online features are on, are kept only as long as needed to run and protect the service, unless the law requires longer.
 Emails you send us are kept as long as needed to answer you and deal with the matter.</p>
 
@@ -165,7 +163,7 @@ Google describes its safeguards in
 
 <h2>13. Children</h2>
 <p>The app is a general-audience music player. It is not directed to children under 13 (or the higher age set by local law), and its
-ad requests are not set up as child-directed. The optional profile age is stored on the device and does not change the ads.
+ad requests are not set up as child-directed. The optional profile accepts only ages of 13 and over; the age is stored on the device and does not change the ads.
 We do not knowingly collect children's personal information. Parents or guardians with a concern can contact us.</p>
 
 <h2>14. Changes to this policy</h2>
