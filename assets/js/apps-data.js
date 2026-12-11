@@ -54,5 +54,9 @@ window.ENTITY_APPS = {
     "entity-music": {
         playUrl: "",
         testingUrl: ""
+    },
+    "entity-themes": {
+        playUrl: "",
+        testingUrl: "https://play.google.com/apps/testing/com.entity.themes.utility"
     }
 };
