@@ -58,5 +58,9 @@ window.ENTITY_APPS = {
     "entity-themes": {
         playUrl: "",
         testingUrl: "https://play.google.com/apps/testing/com.entity.themes.utility"
+    },
+    "entity-filemanager": {
+        playUrl: "",
+        testingUrl: ""
     }
 };

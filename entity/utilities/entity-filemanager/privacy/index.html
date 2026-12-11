@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entity File Manager Privacy Policy</title>
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0A1528">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=4">
+<link rel="stylesheet" href="/assets/css/entity.css?v=5">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-bar"><div class="wrap">
+<a class="brand" href="/"><span class="nav-mark" aria-hidden="true">TAM</span> Tabish Ali Mughal</a>
+<a class="bar-link" href="/#apps">Apps &amp; Games</a>
+</div></header>
+<main id="main">
+<nav class="crumbs"><a href="/">Home</a> / <a href="/entity/#utilities">Utilities</a> / Entity File Manager</nav>
+<div class="card policy">
+<h1>Entity File Manager &mdash; Privacy Policy</h1>
+<p class="muted">Effective and last updated: <time datetime="2026-12-11">11 December 2026</time><br>
+App: Entity File Manager (Android package <code>com.entity.filemanager.utility</code>)<br>
+Developer: Tabish Ali Mughal</p>
+
+<p>Entity File Manager (&ldquo;the app&rdquo;) is a free file manager for Android phones, tablets, ChromeOS and Android TV, made by Tabish Ali Mughal (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy covers this app only, not our other apps or other companies' websites and services.</p>
+<p>In short:</p>
+<ul>
+<li>Your files, file names and folder contents stay on your device. We never receive them. There are no accounts.</li>
+<li>The app uses Android's <strong>All files access</strong> only to do what you ask: browse, copy, move, rename, delete, search, compress and extract files.</li>
+<li>The app shows ads from <strong>Google AdMob</strong>, with Google's consent message where required (section 6). Ads never appear while a file operation runs.</li>
+<li>The app contacts only: Google (ads), a version file on our website (section 7), and servers you add yourself (section 5).</li>
+</ul>
+
+<h2>1. No accounts and no analytics of ours</h2>
+<p>There is no sign-up or login, and no analytics or crash-reporting service of ours. We do not read your contacts, messages, camera, microphone or location. File names, folder names and file contents are never sent to us or to advertisers.</p>
+
+<h2>2. All files access: what it is used for</h2>
+<p>A file manager cannot work without seeing your files. The app asks Android for the special &ldquo;All files access&rdquo; permission (<code>MANAGE_EXTERNAL_STORAGE</code>) so it can list and change files on your internal storage, SD card and USB drives. You see an explanation in the app before Android asks. It is used only for actions you start, and you can withdraw it at any time in Android Settings &gt; Apps &gt; Entity File Manager &gt; Permissions. Without it the app cannot show your files.</p>
+<p>Android does not let any app read other apps' <code>Android/data</code> folders, so those are not shown.</p>
+
+<h2>3. What is stored on your device</h2>
+<ul>
+<li><strong>Settings:</strong> theme, language, sort order, view mode, bookmarks, list of locked folders, recycle bin settings.</li>
+<li><strong>Search index:</strong> a local database of file names, sizes and dates on your storage, so search is fast. It never leaves the device.</li>
+<li><strong>Recycle bin:</strong> deleted items are moved to a hidden folder (<code>.EntityTrash</code>) on the same storage until you restore them or they expire.</li>
+<li><strong>App PIN:</strong> only a salted hash of the PIN, to protect locked folders. Locked folders hide access in the app; they do not encrypt the files.</li>
+<li><strong>Vault:</strong> files you move to the vault are encrypted (AES-256-GCM) with a key derived from your PIN and stored inside the app. We cannot recover them. If you forget the PIN, only the recovery code shown when you created the vault can open it. Uninstalling the app deletes the vault.</li>
+<li><strong>Server passwords:</strong> saved in Android's encrypted storage (Keystore-backed) on your device.</li>
+<li><strong>Operation journal:</strong> a small record of running copy/move jobs so they can be resumed after an interruption. Deleted when the job ends.</li>
+</ul>
+
+<h2>4. How to delete your data</h2>
+<p>Android Settings &gt; Apps &gt; Entity File Manager &gt; Storage &gt; Clear storage, or uninstall the app. This removes the index, settings, vault and saved passwords. Files you copied or moved are normal files and stay where you put them. Items in the recycle bin are inside your storage in <code>.EntityTrash</code>; empty the bin first if you want them gone.</p>
+
+<h2>5. Network features (only on your own servers)</h2>
+<p>The app can connect to FTP, FTPS, SFTP, SMB and WebDAV servers that <strong>you</strong> add, such as a NAS or home server, and only when you open them or transfer files. Data goes directly between your device and that server. We never see it. SFTP remembers the server's host key after first use and warns if it changes. FTP and plain WebDAV are not encrypted: use FTPS, SFTP or HTTPS where possible.</p>
+<p><strong>Wi-Fi transfer:</strong> when you start it, the app runs a small web server on your local network, protected by a random six-digit code shown on screen. It stops when you leave that screen. Anyone on your Wi-Fi who has the code can see and upload files, so start it only on networks you trust.</p>
+<p>There is no cloud storage integration (no Google Drive, Dropbox or OneDrive).</p>
+
+<h2>6. Advertising (Google AdMob)</h2>
+<p>The app is free and shows full-screen ads from Google AdMob, only while the app is open, none in the first fifteen minutes and at most one every fifteen minutes after that. Ads are never shown on launch, on delete or rename, or in a way that pauses a file operation. The app uses Google's User Messaging Platform (UMP) for consent; ads are requested only when UMP reports that ads can be requested.</p>
+<p><strong>What Google may collect:</strong> the Android advertising ID, the app set ID, IP address and the approximate location estimated from it, device and app information (model, Android version, language, app version), ad and app interactions, diagnostics such as crash logs, and your consent choices. The app does not give Google your file names, file contents or settings.</p>
+<p><strong>Purposes:</strong> showing, personalising, limiting and measuring ads, preventing fraud and abuse, and keeping the ads service working. Google and its partners may use this data across apps and sites under their own policies.</p>
+<p><strong>Your choices:</strong></p>
+<ul>
+<li>Where a consent message is required, such as in the EEA, UK and Switzerland, it lets you choose. Refusing may mean limited ads or none.</li>
+<li>Where Google's consent system requires it, Settings shows <em>Ad privacy choices</em> to change your choice at any time.</li>
+<li>In Android Settings, find Ads or Privacy &gt; Ads to delete or reset the advertising ID.</li>
+<li>Manage personalised ads for your Google account at <a href="https://myadcenter.google.com/" rel="noopener">My Ad Center</a>.</li>
+</ul>
+<p>Read more: <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses data in advertising</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">data collected by Google's ads software</a>.</p>
+
+<h2>7. Update check</h2>
+<p>At start the app may request a small public version file from our website (<code>tabishalimughal.github.io</code>, hosted on GitHub Pages) to learn whether an update is required. The request carries no account or advertising identifier from the app. Like any web server, the host receives your IP address and the request and keeps its own logs under its own policy.</p>
+
+<h2>8. Permissions and why they are used</h2>
+<ul>
+<li><strong>All files access</strong> (<code>MANAGE_EXTERNAL_STORAGE</code>): section 2. On Android 10 and older the storage read/write permissions are used instead.</li>
+<li><strong>Internet and network state / Wi-Fi state:</strong> ads, your own servers, Wi-Fi transfer.</li>
+<li><strong>Foreground service for data sync</strong> (<code>FOREGROUND_SERVICE_DATA_SYNC</code>), <strong>wake lock</strong> and <strong>notifications:</strong> keep large copies, moves, extractions and transfers running with a progress notification when the screen is off or the app is in the background.</li>
+<li><strong>Biometric:</strong> optional fingerprint or face unlock for locked folders. Biometric data is handled by Android and never reaches the app.</li>
+<li><strong>Request delete packages:</strong> lets you open Android's uninstall screen from the app manager.</li>
+<li><strong>Advertising ID and ad services:</strong> added by Google's ads software.</li>
+</ul>
+<p>The app lists your launchable apps in its app manager (to back up or uninstall them). The list stays on your device.</p>
+
+<h2>9. Sharing and selling</h2>
+<p>We do not sell your data for money and we receive none of your files or activity. Data goes to: Google, for ads (section 6); GitHub Pages, for the update check (section 7); the servers you add (section 5); and authorities where the law requires disclosure of something we hold. Some US state laws may treat personalised advertising as &ldquo;selling&rdquo;, &ldquo;sharing&rdquo; or &ldquo;targeted advertising&rdquo;; use the choices in section 6 to limit it.</p>
+
+<h2>10. Retention and security</h2>
+<p>Data on your device stays until you delete it (section 4). Google keeps ad data under its own policies. Emails you send us are kept as long as needed to answer you. App data is kept in Android's private app storage; vault files and saved passwords are encrypted as described above. Normal files you manage are not encrypted by the app.</p>
+
+<h2>11. Legal bases and your rights</h2>
+<p>Where the GDPR or UK GDPR applies, the bases are your <strong>consent</strong>, for ads where it is required, and <strong>legitimate interests</strong>, for running and protecting the service and answering messages. Depending on where you live (including the EEA, UK and some US states), you may have the right to access, correct, delete, receive a copy of, or restrict use of your personal data; object; withdraw consent; and opt out of targeted advertising or sale. You can also complain to your data protection authority. We hold no account that links you to data, so we usually cannot identify information about you; for ad data use section 6 or <a href="https://support.google.com/policies/troubleshooter/7575787" rel="noopener">contact Google</a>.</p>
+
+<h2>12. International transfers</h2>
+<p>Google and GitHub may process data in the United States and other countries whose laws may differ from yours. Google describes its safeguards in <a href="https://policies.google.com/privacy/frameworks" rel="noopener">its data transfer frameworks</a>.</p>
+
+<h2>13. Children</h2>
+<p>The app is for a general audience. It is not directed to children under 13 (or the higher age set by local law), and its ad requests are not set up as child-directed. We do not knowingly collect children's personal information. Parents or guardians with a concern can contact us.</p>
+
+<h2>14. Changes to this policy</h2>
+<p>If the app's handling of data changes, the updated policy will be posted on this page with a new &ldquo;Last updated&rdquo; date.</p>
+
+<h2>15. Contact</h2>
+<p>Developer: Tabish Ali Mughal<br>
+Email: <a href="mailto:tabishalimughal@gmail.com">tabishalimughal@gmail.com</a><br>
+GitHub: <a href="https://github.com/TabishAliMughal" rel="noopener">https://github.com/TabishAliMughal</a></p>
+
+</div>
+</main>
+<footer>&copy; Tabish Ali Mughal &middot; <a href="/">Developer website</a> &middot; <a href="/privacy/">App Privacy Policies</a></footer>
+</body>
+</html>
