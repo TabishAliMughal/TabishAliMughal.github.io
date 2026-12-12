@@ -28,8 +28,8 @@
     "minSupportedVersionCode": 26121199
   },
   "com.entity.loopfill.game": {
-    "latestVersionCode": 1,
-    "minSupportedVersionCode": 1
+    "latestVersionCode": 26121201,
+    "minSupportedVersionCode": 26121199
   },
   "com.entity.dropsort.game": {
     "latestVersionCode": 26121201,
