@@ -20,8 +20,8 @@
     "minSupportedVersionCode": 6
   },
   "com.entity.bricksbreaker.game": {
-    "latestVersionCode": 7,
-    "minSupportedVersionCode": 5
+    "latestVersionCode": 26121201,
+    "minSupportedVersionCode": 26121199
   },
   "com.entity.bubbleshooter.game": {
     "latestVersionCode": 9,
