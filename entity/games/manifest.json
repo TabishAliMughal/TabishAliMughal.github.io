@@ -12,8 +12,8 @@
     "minSupportedVersionCode": 26121199
   },
   "com.entity.wordpuzzlematching.game": {
-    "latestVersionCode": 6,
-    "minSupportedVersionCode": 4
+    "latestVersionCode": 26121201,
+    "minSupportedVersionCode": 26121199
   },
   "com.entity.wordpuzzleselecting.game": {
     "latestVersionCode": 8,
