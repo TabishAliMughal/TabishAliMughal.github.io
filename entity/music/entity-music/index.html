@@ -31,8 +31,9 @@
 <h1>Entity Music</h1>
 <p class="tagline">Music player for your own files with a custom volume panel and equalizer.</p>
 <div class="actions">
-<!-- Google Play links: "entity-music" in /assets/js/apps-data.js - set playUrl (https://play.google.com/store/apps/details?id=com.entity.music.app) once the app is public to turn this badge live. Internal testing only for now, so no beta link. -->
+<!-- Google Play links: "entity-music" in /assets/js/apps-data.js - playUrl (https://play.google.com/store/apps/details?id=com.entity.music.app) turns this badge live; testingUrl drives the beta link (closed testing). -->
 <span class="app-store-badge" aria-disabled="true"><i class="fab fa-google-play"></i> Coming soon to Google Play</span>
+<a class="app-store-badge is-live app-test-link" href="https://play.google.com/apps/testing/com.entity.music.app" target="_blank" rel="noopener" aria-label="Join the beta (Android): Entity Music on Google Play (opens in a new tab)"><i class="fab fa-android" aria-hidden="true"></i> Join the beta (Android)</a>
 <a href="/entity/music/entity-music/privacy/">Privacy policy</a>
 </div>
 </div>
@@ -76,6 +77,7 @@
 <li>Position, size, colours, transparency and blur, with a live preview</li>
 <li>Media, ring, notification, alarm and call volume from one panel</li>
 <li>Volume boost up to 150 percent in Entity Music, held by a limiter</li>
+<li>Optional: hold a volume key to keep raising or lowering the volume, even in the background</li>
 <li>Optional: uses an accessibility service only to detect the volume keys, and only after you agree</li>
 </ul>
 </div>
@@ -83,10 +85,12 @@
 <div class="card">
 <h2>Sound and library</h2>
 <ul>
-<li>Graphic equalizer (10, 15 or 31 bands) and parametric equalizer (up to 64 bands)</li>
+<li>Graphic equalizer (10, 15 or 31 bands) and parametric equalizer (up to 64 bands); tap above or below a fader knob to fine-tune it by 0.5 dB</li>
 <li>Presets per output, device or song; headphone correction presets, searchable offline</li>
 <li>Gapless playback, crossfade up to 12 seconds and ReplayGain</li>
-<li>Browse 20 ways and sort 22 ways; playlists with M3U, M3U8, PLS and WPL</li>
+<li>Pick which folders the library scan includes, so voice notes and other sounds stay out</li>
+<li>Browse 20 ways and sort 22 ways; multi-select with Select all; playlists with M3U, M3U8, PLS and WPL</li>
+<li>Smooth scrolling and quick start, even with large libraries</li>
 <li>Floating player, widgets, Android Auto and Bluetooth autoplay</li>
 <li>Plays MP3, FLAC, WAV, OGG, Opus, AAC and M4A</li>
 </ul>

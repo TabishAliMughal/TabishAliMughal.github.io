@@ -13,7 +13,7 @@ Static HTML/CSS/JS, no build step. Repo: `TabishAliMughal/TabishAliMughal.github
 | Path | Purpose |
 |---|---|
 | `index.html` | Home page: hero, About, Experience, Skills, AI-Enhanced Development, Projects, Apps & Games (`#apps`), VS Code Extensions (`#extensions`), Contact (with the cost-calculator call-to-action) |
-| `entity/index.html` | Entity Corporation app studio page (https://tabishalimughal.github.io/entity/): hero, Entity ecosystem (`#ecosystem`: one block per branch with its logo and app cards; Games block = 7-game grid with Play + beta links from `apps-data.js`), Our approach, Contact. Layout in `assets/css/company.css` |
+| `entity/index.html` | Entity Corporation app studio page (https://tabishalimughal.github.io/entity/): hero, Entity ecosystem (`#ecosystem`: one block per branch with its logo and app cards; Games block = 9-game grid with Play + beta links from `apps-data.js`), Our approach, Contact. Layout in `assets/css/company.css` |
 | `cost-calculator/` | Client cost calculator (https://tabishalimughal.github.io/cost-calculator/): `index.html`, `calculator.js` (UI), `cost-model.js` (formula), `pricing-data.js` (GENERATED prices) |
 | `assets/css/calculator.css` | Cost calculator page layout (loaded after tokens.css + entity.css) |
 | `assets/images/entity/` | Entity Corporation logo (`entity-corporation-256.webp`, copied from `Branding\logomaker\entity_brand\out\entity-corporation\`) |
@@ -45,7 +45,7 @@ Static HTML/CSS/JS, no build step. Repo: `TabishAliMughal/TabishAliMughal.github
 To update the Entity Corporation logo, re-run `python build_brand.py --corporation` in `Branding\logomaker\entity_brand\` and copy `entity-corporation-256.webp` again.
 
 Games (slugs): `entity-arrows`, `entity-sudoku`, `entity-tubes-game`, `entity-wordpuzzlematching`,
-`entity-wordpuzzleselecting`, `entity-bricksbreaker`, `entity-bubbleshooter`.
+`entity-wordpuzzleselecting`, `entity-bricksbreaker`, `entity-bubbleshooter`, `entity-dropsort`, `entity-loopfill`.
 
 ## Important rules
 

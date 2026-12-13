@@ -24,5 +24,20 @@ window.VSCODE_EXTENSIONS = [
         icon: "assets/images/extensions/entity-svnworkflow.svg",
         marketplace: "https://marketplace.visualstudio.com/items?itemName=TabishAliMughal.Entity-SVNWorkflow",
         source: "https://github.com/TabishAliMughal/Entity-SVNWorkFlow_vscode"
+    },
+    {
+        id: "TabishAliMughal.entity-api-client",
+        name: "Entity API Client",
+        description: "API client for VS Code: requests saved as files in your project, curl for every request, environments, assertions and a runner. No account, no telemetry.",
+        features: [
+            "Requests are plain JSON files in your project, so git shares them",
+            "Live curl for every request (bash, cmd, PowerShell), redacted by default",
+            "Environments, secrets in VS Code SecretStorage, OAuth 2.0 and 15+ auth types",
+            "No-code assertions, pm.* scripts, collection runner and Test Explorer",
+            "Imports Postman, OpenAPI, Insomnia, HAR, .http, Bruno and more"
+        ],
+        icon: "assets/images/extensions/entity-api-client.webp",
+        marketplace: "https://marketplace.visualstudio.com/items?itemName=TabishAliMughal.entity-api-client",
+        source: ""
     }
 ];
