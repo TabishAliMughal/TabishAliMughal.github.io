@@ -36,7 +36,7 @@ window.VSCODE_EXTENSIONS = [
             "No-code assertions, pm.* scripts, collection runner and Test Explorer",
             "Imports Postman, OpenAPI, Insomnia, HAR, .http, Bruno and more"
         ],
-        icon: "assets/images/extensions/entity-api-client.webp",
+        icon: "assets/images/extensions/entity-api-client.webp?v=2",
         marketplace: "https://marketplace.visualstudio.com/items?itemName=TabishAliMughal.entity-api-client",
         source: ""
     }
