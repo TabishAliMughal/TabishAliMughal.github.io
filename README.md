@@ -15,6 +15,7 @@ Static HTML/CSS/JS, no build step. Repo: `TabishAliMughal/TabishAliMughal.github
 | `index.html` | Home page: hero, About, Experience, Skills, AI-Enhanced Development, Projects, Apps & Games (`#apps`), VS Code Extensions (`#extensions`), Contact (with the cost-calculator call-to-action) |
 | `entity/index.html` | Entity Corporation app studio page (https://tabishalimughal.github.io/entity/): hero, Entity ecosystem (`#ecosystem`: one block per branch with its logo and app cards; Games block = 9-game grid with Play + beta links from `apps-data.js`), Our approach, Contact. Layout in `assets/css/company.css` |
 | `cost-calculator/` | Client cost calculator (https://tabishalimughal.github.io/cost-calculator/): `index.html`, `calculator.js` (UI), `cost-model.js` (formula), `pricing-data.js` (GENERATED prices) |
+| `request/` | "Request Game Or App" page (https://tabishalimughal.github.io/request/): embedded Google Form for app and game suggestions. See `docs/request-page.md` |
 | `assets/css/calculator.css` | Cost calculator page layout (loaded after tokens.css + entity.css) |
 | `assets/images/entity/` | Entity Corporation logo (`entity-corporation-256.webp`, copied from `Branding\logomaker\entity_brand\out\entity-corporation\`) |
 | `assets/images/entity/<branch>/logo.svg` | Branch logos for the ecosystem section (corporation, finance, lms, music, notification, extensions, aitools), copied from `Branding\logos\<branch>\logo.svg` |

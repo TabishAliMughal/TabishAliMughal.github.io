@@ -51,13 +51,13 @@ p { margin: 0 0 1em; }
 }
 .nav-name { white-space: nowrap; }
 
-.nav-menu { display: flex; align-items: center; gap: 4px; }
+.nav-menu { display: flex; align-items: center; gap: 2px; }
 
 .nav-link {
     color: var(--muted);
     text-decoration: none;
     font-weight: 500;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     padding: 8px 6px;
     border-radius: var(--radius-s);
     position: relative;
@@ -105,7 +105,7 @@ p { margin: 0 0 1em; }
 .hamburger.active .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* Hamburger at 1160 px and below. Above it the nav container is 1160 px wide (1104 px of content); the logo
-   plus the full link row (incl. "Entity" and "Pricing", 6 px link padding) must fit in that. */
+   plus the full link row (incl. "Request", 6 px link padding, 0.9rem) must fit in that. */
 @media (max-width: 1160px) {
     .hamburger { display: inline-flex; }
     .nav-menu {
