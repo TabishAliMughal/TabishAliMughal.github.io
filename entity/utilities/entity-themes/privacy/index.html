@@ -23,7 +23,7 @@
 <nav class="crumbs"><a href="/">Home</a> / <a href="/entity/#utilities">Utilities</a> / Entity Themes</nav>
 <div class="card policy">
 <h1>Entity Themes &mdash; Privacy Policy</h1>
-<p class="muted">Effective and last updated: <time datetime="2026-12-11">11 December 2026</time><br>
+<p class="muted">Effective and last updated: <time datetime="2026-12-25">25 December 2026</time><br>
 App: Entity Themes (Android package <code>com.entity.themes.utility</code>)<br>
 Developer: Tabish Ali Mughal</p>
 
@@ -33,6 +33,7 @@ Developer: Tabish Ali Mughal</p>
 <li>There are no accounts. Your choices stay on your device. We do not receive them.</li>
 <li>On phones and tablets the app shows ads from <strong>Google AdMob</strong>. Google collects device and ad data for this, including the advertising ID, unless you limit it (section 5). There are no ads on Android TV or Wear OS, and never in wallpapers, the screensaver, the TV home screen or the volume panel.</li>
 <li>The app checks our website for new themes about once a day. This sends no identifier from the app (section 6).</li>
+<li>The optional Entity Launcher home screen for phones and tablets works on your device. Your app list and layout are not sent to us.</li>
 <li>Android backup is controlled by Android; the app stores only settings and your applied choices.</li>
 </ul>
 
@@ -43,6 +44,8 @@ Developer: Tabish Ali Mughal</p>
 <ul>
 <li><strong>Settings:</strong> which features you switched on, light or dark mode, and which theme, wallpaper, icon pack, volume style, TV theme or screensaver you applied.</li>
 <li><strong>Catalog:</strong> a copy of the list of themes, and any wallpaper image you downloaded.</li>
+<li><strong>Entity Launcher (if you turn it on):</strong> your home screen layout, folders, hidden apps, widgets and launcher settings. A layout backup file is written only where you choose to save it.</li>
+<li><strong>Theme library:</strong> downloaded themes, icon packs and videos, kept in the app's private storage.</li>
 <li><strong>Shared choices for system components:</strong> the live wallpaper, screensaver, TV home screen and volume panel read your applied choice from a small private file so they work without the app being open.</li>
 </ul>
 <p>Applied wallpapers are handed to Android's wallpaper manager, which stores them under Android's own rules.</p>
@@ -56,8 +59,10 @@ Developer: Tabish Ali Mughal</p>
 <li><strong>Internet and network state</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): ads, and downloading new themes.</li>
 <li><strong>Advertising ID and ad services</strong> (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>): added by Google's ads software to deliver, personalise and measure ads on phones and tablets.</li>
 <li><strong>Wake lock and foreground service</strong>: added by Google's ads software or Android libraries; the app does not run background services of its own.</li>
+<li><strong>Uninstall apps and open notifications</strong> (<code>REQUEST_DELETE_PACKAGES</code>, <code>EXPAND_STATUS_BAR</code>): used by Entity Launcher. Uninstalling always shows Android's own confirmation.</li>
+<li><strong>Notification access (optional, off by default):</strong> only for notification dots in Entity Launcher. The app uses it to know which apps have a notification. It does not read, store or send what a notification says. Turn it off in the launcher settings or in Android's notification access settings.</li>
 <li><strong>Accessibility service (optional, off by default):</strong> see section 7. No special permission is needed for live wallpapers, icon packs or the TV screensaver.</li>
-<li><strong>App list visibility:</strong> on Android TV the Entity TV home screen lists your installed apps so you can open them, and the icon request feature lists your launchable apps when you ask it to. The list stays on your device; the icon request shares it only through the share sheet you choose.</li>
+<li><strong>App list visibility:</strong> Entity Launcher (phones and tablets, including work profile apps) and the Entity TV home screen list your installed apps so you can open them, and the icon request feature lists your launchable apps when you ask it to. The list stays on your device; the icon request shares it only through the share sheet you choose.</li>
 </ul>
 <p>You can turn each feature off in Settings. Turning a feature off disables its component in Android.</p>
 
@@ -75,7 +80,7 @@ Developer: Tabish Ali Mughal</p>
 <p>Read more: <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>, <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses data in advertising</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">data collected by Google's ads software</a>.</p>
 
 <h2>6. Theme catalog and updates</h2>
-<p>About once a day while the app is open, it requests a public file from our website (<code>tabishalimughal.github.io</code>, hosted on GitHub Pages) with the list of themes, and may download wallpaper images listed there. The request carries no account or advertising identifier from the app. Like any web server, the host receives your IP address and the request and keeps its own logs under its own policy. The app also checks a small version file on the same site to find out whether an update is required.</p>
+<p>About once a day while the app is open, it requests a public file from our website (<code>tabishalimughal.github.io</code>, hosted on GitHub Pages) with the list of themes, and may download the wallpapers, videos, icon packs and launcher presets listed there. These are data files only; no code is downloaded. The request carries no account or advertising identifier from the app. Like any web server, the host receives your IP address and the request and keeps its own logs under its own policy. "Report this item" opens your own email app with a message to us; nothing is sent unless you send it. The app also checks a small version file on the same site to find out whether an update is required.</p>
 
 <h2>7. Accessibility service (optional volume panel)</h2>
 <p>Entity Themes includes an Android Accessibility service for its optional styled volume panel. It is <strong>off by default</strong>.</p>
@@ -88,7 +93,7 @@ Developer: Tabish Ali Mughal</p>
 </ul>
 
 <h2>8. Android TV and Wear OS</h2>
-<p>The Entity TV home screen, the screensaver and the TV settings screens show no ads and make no network requests while you use the home screen or screensaver. Wear OS screens show no ads. The TV home screen lists the apps installed on your TV so you can open them; this list is not sent anywhere.</p>
+<p>Entity Launcher shows no ads and makes no network requests. The Entity TV home screen, the screensaver and the TV settings screens show no ads and make no network requests while you use the home screen or screensaver. Wear OS screens show no ads. The TV home screen lists the apps installed on your TV so you can open them; this list is not sent anywhere.</p>
 
 <h2>9. Sharing and selling</h2>
 <p>We do not sell your data for money, and we do not receive your settings or activity. Data goes to: Google, for ads (section 5); GitHub Pages, for the theme catalog (section 6); the app you pick when you share an icon request; and authorities, where the law requires us to disclose something we hold. Some US state laws may treat personalised advertising as &ldquo;selling&rdquo;, &ldquo;sharing&rdquo; or &ldquo;targeted advertising&rdquo;; use the choices in section 5 to limit it.</p>
