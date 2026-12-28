@@ -12,20 +12,20 @@
     "minSupportedVersionCode": 26062600
   },
   "com.entity.wordpuzzlematching.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122801,
+    "minSupportedVersionCode": 26062800
   },
   "com.entity.wordpuzzleselecting.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122801,
+    "minSupportedVersionCode": 26062800
   },
   "com.entity.bricksbreaker.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122801,
+    "minSupportedVersionCode": 26062800
   },
   "com.entity.bubbleshooter.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122801,
+    "minSupportedVersionCode": 26062800
   },
   "com.entity.loopfill.game": {
     "latestVersionCode": 26122502,
