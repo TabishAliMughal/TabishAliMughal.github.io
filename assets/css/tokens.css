@@ -9,7 +9,10 @@
 
     /* colour */
     --bg: #0A1528;          /* page */
-    --surface: #101F3A;     /* panels, cards */
+    --solid: #101F3A;
+    --surface: rgba(16, 31, 58, 0.68); /* glass: panels, cards (WebUIStandard.md) */
+    --glass-edge: rgba(91, 184, 255, 0.18);
+    --glass-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
     --surface-2: #162A4D;   /* raised: inputs, chips, hover */
     --line: #24406B;        /* borders, circuit traces */
     --line-soft: rgba(91, 184, 255, 0.07); /* background grid */
@@ -182,4 +185,38 @@ a.app-store-badge.is-live:hover { background: var(--amber); }
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+}
+
+/* Entity Glass, dark only (WebUIStandard.md). The sticky navbar stays near-opaque on purpose (docs/DESIGN.md). */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(60vmax 50vmax at 8% 4%, rgba(26, 49, 88, 0.85), transparent 70%),
+        radial-gradient(50vmax 45vmax at 95% 20%, rgba(255, 138, 61, 0.14), transparent 70%),
+        radial-gradient(60vmax 50vmax at 55% 105%, rgba(77, 168, 255, 0.18), transparent 70%);
+}
+
+.ai-note, .project-card, .app-card, .beta-help, .ext-card, .contact-form form, .calc-cta, .about-entity,
+.entity-brand, .card, .eco-card, .game-card {
+    box-shadow: var(--glass-shadow);
+}
+.ai-note, .project-card, .app-card, .beta-help, .ext-card, .about-entity, .entity-brand, .eco-card, .game-card {
+    border-color: var(--glass-edge);
+    -webkit-backdrop-filter: blur(16px) saturate(150%);
+    backdrop-filter: blur(16px) saturate(150%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    :root { --surface: var(--solid); }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more), (forced-colors: active) {
+    :root { --surface: var(--solid); }
+    body::before { display: none; }
 }

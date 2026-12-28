@@ -208,7 +208,7 @@ p { margin: 0 0 1em; }
     padding: 6px;
     border-radius: var(--radius-l);
     border: 2px solid transparent;
-    background: linear-gradient(var(--surface), var(--surface)) padding-box, var(--grad) border-box;
+    background: linear-gradient(var(--solid), var(--solid)) padding-box, var(--grad) border-box;
 }
 .profile-image {
     display: block;
