@@ -1,15 +1,15 @@
 {
   "com.entity.arrows.game": {
-    "latestVersionCode": 26122301,
-    "minSupportedVersionCode": 26062300
+    "latestVersionCode": 26122501,
+    "minSupportedVersionCode": 26062600
   },
   "com.entity.sudoku.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122501,
+    "minSupportedVersionCode": 26062600
   },
   "com.entity.tubes.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122501,
+    "minSupportedVersionCode": 26062600
   },
   "com.entity.wordpuzzlematching.game": {
     "latestVersionCode": 26121201,
@@ -28,11 +28,11 @@
     "minSupportedVersionCode": 26121199
   },
   "com.entity.loopfill.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122502,
+    "minSupportedVersionCode": 26062600
   },
   "com.entity.dropsort.game": {
-    "latestVersionCode": 26121201,
-    "minSupportedVersionCode": 26121199
+    "latestVersionCode": 26122501,
+    "minSupportedVersionCode": 26062600
   }
 }
